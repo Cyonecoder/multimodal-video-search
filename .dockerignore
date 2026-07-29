@@ -1,0 +1,33 @@
+# Version control
+.git
+.gitignore
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite*
+
+# Generated media / scratch space
+temp/
+workspace/
+audio/
+frames/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
